@@ -36,8 +36,8 @@ public final class MortgageManager {
 
     public static CompoundTag data(Player p) {
         CompoundTag root = p.getPersistentData();
-      if (!root.contains("PlayerPersisted")) root.put("PlayerPersisted", new CompoundTag());
-CompoundTag persisted = root.getCompound("PlayerPersisted");
+              if (!root.contains("PlayerPersisted")) root.put("PlayerPersisted", new CompoundTag());
+        CompoundTag persisted = root.getCompound("PlayerPersisted");
         if (!persisted.contains(ROOT)) persisted.put(ROOT, new CompoundTag());
         return persisted.getCompound(ROOT);
     }
