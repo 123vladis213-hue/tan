@@ -44,18 +44,12 @@ public final class MortgageManager {
     private static BlockPos home(CompoundTag d) { return new BlockPos(d.getInt("hx"), d.getInt("hy"), d.getInt("hz")); }
     private static void red(ServerPlayer p, String s) { p.sendSystemMessage(Component.literal(s).withStyle(ChatFormatting.RED)); }
 
-    public static boolean sign(ServerPlayer sp) {
-        CompoundTag d = data(sp);
-        if (d.getInt("state") != 0) { red(sp, "Ипотека уже оформлена. Банк помнит о вас."); return false; }
-        BlockPos h = sp.blockPosition();
-        d.putInt("state", 1); d.putInt("timer", PERIOD);
-        d.putInt("hx", h.getX()); d.putInt("hy", h.getY()); d.putInt("hz", h.getZ());
-        Quests.grant(sp, "signed");
-        Scenes.title(sp, "§6ИПОТЕКА ОФОРМЛЕНА", "§730 лет · 17% · дом здесь: " + h.getX() + " " + h.getY() + " " + h.getZ());
-        Scenes.script(sp, 50, new String[][]{
-                {"Диктор", "Поздравляем! Вы стали владельцем мелкого шрифта."},
-                {"Диктор", "Первый платёж через " + (PERIOD / 20) + " секунд. Коммунальщик уже выехал (на всякий случай)."}});
-        return true;
+        public static CompoundTag data(Player p) {
+        CompoundTag root = p.getPersistentData();
+        if (!root.contains("PlayerPersisted")) root.put("PlayerPersisted", new CompoundTag());
+        CompoundTag persisted = root.getCompound("PlayerPersisted");
+        if (!persisted.contains(ROOT)) persisted.put(ROOT, new CompoundTag());
+        return persisted.getCompound(ROOT);
     }
 
     public static void tick(ServerPlayer sp) {
