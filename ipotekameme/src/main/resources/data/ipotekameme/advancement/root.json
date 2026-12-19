@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:mortgage_contract"
+    },
+    "title": "Добро пожаловать в ипотеку",
+    "description": "Квартирный вопрос испортил не только москвичей",
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

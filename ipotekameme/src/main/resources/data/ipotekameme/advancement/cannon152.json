@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "ipotekameme:cannon_152"
+    },
+    "title": "Калибр имеет значение",
+    "description": "Получи пушку 152 мм",
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:cannon_152"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:factory"
+}

@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": "Добросовестный должник",
+    "description": "Заплати коммунальщику. Скучно, но безопасно.",
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "ipotekameme:signed"
+}

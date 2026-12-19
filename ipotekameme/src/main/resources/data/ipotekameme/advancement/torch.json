@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "ipotekameme:welding_torch"
+    },
+    "title": "Сам себе сварщик",
+    "description": "Получи сварочный аппарат",
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:welding_torch"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:steel"
+}

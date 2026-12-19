@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "ipotekameme:tank_factory"
+    },
+    "title": "Заводчанин",
+    "description": "Получи сварочный стенд или построй завод: /ipoteka zavod",
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:tank_factory"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:torch"
+}

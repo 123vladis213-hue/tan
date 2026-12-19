@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:mortgage_contract"
+    },
+    "title": "Бумага всё стерпит",
+    "description": "Скрафти ипотечный договор: бумага + чернила + золотой самородок",
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:mortgage_contract"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:root"
+}
