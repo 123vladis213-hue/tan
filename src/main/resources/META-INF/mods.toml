@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="ipotekameme"
+version="1.0.0"
+displayName="Ипотека: Мем-мод"
+description='''Подпиши ипотеку, откажись платить коммунальщикам, посмотри как экскаватор сносит твой дом,
+получи хрущёвку, построй завод, приварь листы, поставь пушку и поезжай на бой. Танк взорвётся на обломки.'''
+
+[[dependencies.ipotekameme]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ipotekameme]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

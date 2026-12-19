@@ -1,0 +1,23 @@
+{
+  "item.ipotekameme.mortgage_contract": "Ипотечный договор (30 лет, 17%)",
+  "item.ipotekameme.steel_sheet": "Стальной лист",
+  "item.ipotekameme.welding_torch": "Сварочный аппарат «Сам вари»",
+  "item.ipotekameme.scrap_metal": "Металлолом",
+  "item.ipotekameme.armor_chunk": "Обломок брони",
+  "item.ipotekameme.crew_helmet": "Шлемофон (чей-то)",
+  "item.ipotekameme.crew_glove": "Рукавица танкиста",
+  "item.ipotekameme.crew_sandwich": "Бутерброд экипажа",
+  "block.ipotekameme.tank_factory": "Сварочный стенд танка",
+  "entity.ipotekameme.tank": "Танк «Ипотечник»",
+  "entity.ipotekameme.utility_worker": "Коммунальщик Геннадий",
+  "entity.ipotekameme.excavator": "Экскаватор ЖКХ",
+  "entity.ipotekameme.shell": "Снаряд",
+  "item.ipotekameme.shell_45": "Снаряд 45 мм",
+  "item.ipotekameme.cannon_45": "Пушка 45 мм",
+  "item.ipotekameme.shell_76": "Снаряд 76 мм",
+  "item.ipotekameme.cannon_76": "Пушка 76 мм",
+  "item.ipotekameme.shell_122": "Снаряд 122 мм",
+  "item.ipotekameme.cannon_122": "Пушка 122 мм",
+  "item.ipotekameme.shell_152": "Снаряд 152 мм",
+  "item.ipotekameme.cannon_152": "Пушка 152 мм"
+}

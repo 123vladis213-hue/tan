@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "ipotekameme:crew_sandwich"
+    },
+    "title": "Обед из обломков",
+    "description": "Найди бутерброд экипажа в обломках",
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:crew_sandwich"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:boom"
+}

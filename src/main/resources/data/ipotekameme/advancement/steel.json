@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "ipotekameme:steel_sheet"
+    },
+    "title": "Закалённый характер",
+    "description": "Получи стальной лист",
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ipotekameme:steel_sheet"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "ipotekameme:evicted"
+}
